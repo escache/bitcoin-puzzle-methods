@@ -7,6 +7,9 @@ source collection. `INDEX.md` lists every script by purpose (tests, predictors, 
 verification, generators, pipelines/runners/search, tools) with its path, a title derived
 from its filename, and a description taken from its own docstring or header comment
 (scripts with neither are flagged). `MANIFEST.csv` maps each file here to its original path.
+`handbook/Scripts_Master_Handbook.pdf` is the scientific-style master handbook: one sheet per
+script (path, title, source description, lines, size, SHA-256 prefix), grouped by purpose with an
+alphabetical filename listing; its LaTeX source and generator are alongside it in `handbook/`.
 
 Status: **local only, git-ignored, not published.** Per `../PUBLICATION.md`,
 unreviewed scripts are not pushed wholesale. Review/sanitize a subset, then
