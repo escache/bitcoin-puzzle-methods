@@ -2,7 +2,11 @@
 
 All extracted Bitcoin scripts, consolidated from their scattered original locations
 (originals untouched) into this one folder inside the repository root.
-Organized by source collection; see `MANIFEST.csv` for every original path.
+Organized first by area (`bitcoin/`, `distinguished-kangaroo/`, `scratch-extracted/`), then by
+source collection. `INDEX.md` lists every script by purpose (tests, predictors, audit &
+verification, generators, pipelines/runners/search, tools) with its path, a title derived
+from its filename, and a description taken from its own docstring or header comment
+(scripts with neither are flagged). `MANIFEST.csv` maps each file here to its original path.
 
 Status: **local only, git-ignored, not published.** Per `../PUBLICATION.md`,
 unreviewed scripts are not pushed wholesale. Review/sanitize a subset, then
@@ -10,15 +14,26 @@ un-ignore those paths before committing.
 
 Total copied scripts: 2566 (27.4 MB).
 
-## By source collection
+## Layout
 
-| Collection | Scripts |
+| Area | Collection | Scripts |
+|---|---|---:|
+| `bitcoin/` | `home-root/` | 26 |
+| `bitcoin/` | `puzzle71-educational/` | 29 |
+| `bitcoin/` | `puzzle71-corrected/` | 9 |
+| `bitcoin/` | `research-inventory/` | 40 |
+| `bitcoin/` | `shor-quantum-research/` | 40 |
+| `bitcoin/` | `dk-organization/` | 2 |
+| `distinguished-kangaroo/` | `main/` | 1923 |
+| `scratch-extracted/` | — | 497 |
+
+## By purpose (see `INDEX.md`)
+
+| Purpose | Scripts |
 |---|---:|
-| `workspace-distinguished-kangaroo-main` | 1923 |
-| `scratch` | 497 |
-| `bitcoin-research-inventory-2026-10-19` | 40 |
-| `workspace-research-shor-quantum` | 40 |
-| `puzzle71-educational` | 29 |
-| `home-root-bitcoin` | 26 |
-| `puzzle71-corrected` | 9 |
-| `dk-organization-2026-11-30` | 2 |
+| Tests | 529 |
+| Predictors & forecasting | 13 |
+| Audit & verification | 188 |
+| Generators & converters | 52 |
+| Pipelines, runners & search | 197 |
+| Tools & other | 1587 |
