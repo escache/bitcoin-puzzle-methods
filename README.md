@@ -1,11 +1,19 @@
 # Bitcoin Research Methods Inventory
 
-This repository publishes the 311-page explained edition of a historical evidence inventory covering Bitcoin puzzle research methods, implementations, experiments, audits, corrections, and negative results.
+This archive documents Bitcoin puzzle research, including experiments, audits, corrections, and negative results. The [November manuscript](Thorbeck_Research_Methods_Manuscript.pdf) consolidates the October inventory. It is a draft for author review, not a new experimental run.
 
-- [Download the PDF](BITCOIN_RESEARCH_METHODS_EXPLAINED.pdf)
-- [Read the explained report](REPORT_EXPLAINED.md)
-- [Browse the mathematical formulations](METHOD_MATHEMATICS.md)
-- [Browse the method imagery](line-art-atlas/inventory-svg/)
+## Reading guide
+
+| If you want to… | Start here |
+|---|---|
+| Understand the scope and limitations | [Publication excerpt](PUBLICATION_EXCERPT.md) |
+| Read the consolidated argument | [Research methods manuscript](Thorbeck_Research_Methods_Manuscript.pdf) · 141 pages · 28 November 2026 |
+| Consult the historical inventory | [Explained edition](BITCOIN_RESEARCH_METHODS_EXPLAINED.pdf) · 311 pages · [Searchable Markdown](REPORT_EXPLAINED.md) |
+| Compare the mathematical formulations | [Mathematics reference](METHOD_MATHEMATICS.md) |
+| Browse the individual figures | [Inventory illustrations](line-art-atlas/inventory-svg/) |
+| Check which editions you have | [Publication manifest and checksums](PUBLICATION.md) |
+
+The manuscript counts **244 entries in 16 groups**, of which **225 have source-assigned mathematical formulations**. These are catalog counts, not counts of independent experiments or successful predictions.
 
 Author: Cory L. Thorbeck
 
@@ -16,7 +24,7 @@ Author: Cory L. Thorbeck
 
 This is a historical evidence inventory of methods, runs, and audits performed up to October 2026. Inclusion of a method or run does not constitute independent verification or certification. No private key for Puzzle #71 or any other unsolved puzzle is claimed or disclosed. Corrected or retracted claims supersede earlier stronger statements. GPU claims, balances, and external solve status were not rerun or freshly verified for this compilation.
 
-## Current CTheory status — 27 October 2026
+## CTheory evidence — 27 October 2026 inventory
 
 CTheory is useful as a scalar-coordinate decomposition and search-planning framework. The current evidence does not establish a predictive shortcut for Puzzle #71.
 
@@ -28,6 +36,4 @@ CTheory is useful as a scalar-coordinate decomposition and search-planning frame
 | Delta2/predictor claims | Target-derived fitting or calibration is leakage and cannot support a blind forecast. |
 | Search accounting | Total work must include every plausible branch, not only the cheapest leaf. |
 
-This status is intentionally separate from the historical method records below. Later corrections supersede earlier stronger claims.
-
-The `line-art-atlas/inventory-svg/` directory contains the individual SVG diagrams used by the method sheets. The diagrams are also embedded in the PDF.
+The November manuscript preserves the distinction between exact reconstruction and empirical prediction. The December publication update organizes the existing evidence; it does not change those findings.
